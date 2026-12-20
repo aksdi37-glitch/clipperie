@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clipperie : un live de deux heures devient trente clips verticaux</title>
+<meta name="description" content="Dépose ton live ou ton podcast. Clipperie le découpe en clips verticaux de 30 à 60 secondes, sous-titrés, prêts pour TikTok, Reels et Shorts.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Un live de deux heures devient trente clips verticaux">
+<meta property="og:description" content="Clips de 30 à 60 s, sous-titrés, prêts à publier. Accès anticipé : ouverture très bientôt.">
+<meta name="theme-color" content="#2437E8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#2437E8;
+  --yellow:#FFD83D;
+  --paper:#FAFAF7;
+  --ink:#14141A;
+  --grey:#5B5B66;
+  --line:#DDDDD5;
+  --display:'Bricolage Grotesque','Arial Black',system-ui,sans-serif;
+  --body:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);font-size:18px;line-height:1.55;color:var(--ink);background:var(--paper);padding-bottom:84px;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em;line-height:1.05}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+
+/* Hero */
+.hero{background:var(--blue);color:#fff;padding:36px 0 48px}
+.brand{font-family:var(--display);font-weight:800;font-size:22px;color:var(--yellow);margin-bottom:34px}
+.hero h1{font-size:clamp(40px,11vw,68px);margin-bottom:20px}
+.hero p.lead{font-size:20px;max-width:34ch;margin-bottom:28px;color:#EEF0FF}
+.cut{display:block;width:100%;max-width:420px;height:auto;margin:6px 0 30px}
+.btn{display:block;text-align:center;text-decoration:none;background:var(--yellow);color:var(--ink);font-family:var(--display);font-weight:800;font-size:20px;line-height:1.2;padding:18px 22px;border-radius:12px;min-height:56px}
+.btn:active{transform:translateY(1px)}
+.hero .btn{max-width:420px}
+.reassure{margin-top:14px;font-size:16px;color:#DDE1FF}
+
+/* Sections */
+.sec{padding:52px 0}
+.sec h2{font-size:clamp(30px,8vw,44px);margin-bottom:18px;max-width:18ch}
+.sec p{max-width:60ch;margin-bottom:14px}
+.muted{color:var(--grey)}
+
+.benefits{list-style:none;margin-top:26px;border-top:2px solid var(--ink)}
+.benefits li{padding:18px 0;border-bottom:1px solid var(--line)}
+.benefits strong{display:block;font-family:var(--display);font-size:22px;letter-spacing:-.01em;margin-bottom:2px}
+
+/* Offre */
+.offer{background:#fff;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.price{font-family:var(--display);font-weight:800;font-size:64px;letter-spacing:-.03em;line-height:1;margin:6px 0 4px;color:var(--blue)}
+.price small{font-size:22px;color:var(--ink);letter-spacing:0}
+.facts{list-style:none;margin:18px 0 26px}
+.facts li{padding:9px 0 9px 26px;position:relative;border-bottom:1px solid var(--line)}
+.facts li::before{content:"";position:absolute;left:0;top:17px;width:12px;height:12px;background:var(--blue)}
+.offer .btn{background:var(--blue);color:#fff}
+.offer .btn:focus-visible{outline-color:var(--blue)}
+.nolock{margin-top:12px;font-size:16px;color:var(--grey)}
+
+/* Garantie */
+.guarantee{background:var(--yellow)}
+.guarantee h2{max-width:20ch}
+.guarantee p{color:var(--ink)}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details:first-of-type{border-top:2px solid var(--ink)}
+summary{cursor:pointer;font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.01em;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:28px;line-height:1;color:var(--blue)}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:10px}
+
+/* Pied de page */
+footer{background:var(--ink);color:#C9C9D2;padding:36px 0 28px;font-size:15px}
+footer a{color:#fff}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin-bottom:16px}
+footer p{margin-bottom:6px}
+.todo{background:var(--yellow);color:var(--ink);padding:0 4px}
+
+/* Barre d'action fixe sur téléphone */
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2px solid var(--ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.sticky .btn{background:var(--blue);color:#fff;padding:14px 18px;font-size:18px}
+.sticky .btn:focus-visible{outline-color:var(--ink)}
+
+@media (min-width:720px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">Clipperie</div>
+    <h1>Un live de deux heures devient trente clips verticaux.</h1>
+    <p class="lead">Tu publies déjà du format long. Clipperie le découpe en clips de 30 à 60 secondes, sous-titrés, prêts pour TikTok, Reels et Shorts.</p>
+
+    <svg class="cut" viewBox="0 0 320 168" role="img" aria-label="Une longue vidéo de deux heures découpée en clips verticaux">
+      <rect x="10" y="8" width="300" height="30" fill="none" stroke="#FFD83D" stroke-width="2"/>
+      <g stroke="#FFD83D" stroke-width="2"><line x1="60" y1="8" x2="60" y2="38"/><line x1="110" y1="8" x2="110" y2="38"/><line x1="160" y1="8" x2="160" y2="38"/><line x1="210" y1="8" x2="210" y2="38"/><line x1="260" y1="8" x2="260" y2="38"/></g>
+      <text x="20" y="28" fill="#fff" font-size="14" font-family="Arial,sans-serif" font-weight="700">2 h de live</text>
+      <g stroke="#fff" stroke-width="1" stroke-dasharray="3 3" opacity=".7">
+        <line x1="35" y1="38" x2="40" y2="84"/><line x1="85" y1="38" x2="88" y2="84"/><line x1="135" y1="38" x2="136" y2="84"/><line x1="185" y1="38" x2="184" y2="84"/><line x1="235" y1="38" x2="232" y2="84"/><line x1="285" y1="38" x2="280" y2="84"/>
+      </g>
+      <g fill="#FFD83D">
+        <rect x="22" y="84" width="36" height="64"/><rect x="70" y="84" width="36" height="64"/><rect x="118" y="84" width="36" height="64"/><rect x="166" y="84" width="36" height="64"/><rect x="214" y="84" width="36" height="64"/><rect x="262" y="84" width="36" height="64"/>
+      </g>
+      <g fill="#14141A" font-size="11" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">
+        <text x="40" y="142">0:42</text><text x="88" y="142">0:35</text><text x="136" y="142">0:58</text><text x="184" y="142">0:47</text><text x="232" y="142">0:31</text><text x="280" y="142">0:53</text>
+      </g>
+      <text x="160" y="164" fill="#fff" font-size="12" font-family="Arial,sans-serif" text-anchor="middle">… et ainsi de suite, jusqu’à trente</text>
+    </svg>
+
+    <div class="btn">Accès anticipé : ouverture très bientôt</div>
+    <p class="reassure">Les premières places ouvrent dans quelques jours. Reviens vite.</p>
+  </div>
+</header>
+
+<main>
+  <section class="sec">
+    <div class="wrap">
+      <h2>Découper une vidéo prend une journée.</h2>
+      <p>Alors tu ne le fais pas. Tes heures de contenu dorment, et le format court, le seul qui amène de nouvelles personnes vers ta chaîne, reste vide.</p>
+      <p class="muted">Une journée par vidéo, c’est une journée que tu n’as pas pour créer.</p>
+
+      <ul class="benefits">
+        <li><strong>Tu déposes un fichier ou un lien.</strong>Live, podcast, formation : la transcription se fait toute seule.</li>
+        <li><strong>Les meilleurs moments sont repérés.</strong>Chaque clip dure entre 30 et 60 secondes, au format vertical, avec un titre proposé.</li>
+        <li><strong>Tout est sous-titré et prêt à publier.</strong>Tu récupères tes clips en un seul lot.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec offer" id="offre">
+    <div class="wrap">
+      <h2>Accès anticipé</h2>
+      <p>Clipperie est en cours de construction. Pendant les premières semaines, tu m’envoies ta vidéo et je te livre tes clips moi-même, <strong>sous 48 heures</strong>. Tu fais partie de ceux qui décident de ce que l’outil saura faire ensuite.</p>
+      <div class="price">29 €<small> par mois</small></div>
+      <p class="muted">Prix prévu à l’ouverture, moins de 1 € par jour.</p>
+      <ul class="facts">
+        <li>60 clips verticaux par mois</li>
+        <li>Sous-titres incrustés et titre proposé pour chaque clip</li>
+        <li>Livraison sous 48 h après l’envoi de ta vidéo</li>
+        <li>Sans engagement, résiliable à tout moment (à l’ouverture)</li>
+      </ul>
+      <div class="btn">Ouverture très bientôt</div>
+      <p class="nolock">Aucun paiement n’est possible pour l’instant.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <h2>Questions fréquentes</h2>
+      <details>
+        <summary>Est-ce que ça marche pour mon cas ?</summary>
+        <p>Si ta vidéo est surtout de la parole (podcast, live, formation, interview), oui. Si c’est de la musique ou un contenu sans voix, ce n’est pas adapté.</p>
+      </details>
+      <details>
+        <summary>Combien de temps ça me prend ?</summary>
+        <p>Quelques minutes : tu m’envoies ton fichier ou ton lien. Les clips te sont livrés sous 48 heures.</p>
+      </details>
+      <details>
+        <summary>Et si je veux arrêter ?</summary>
+        <p>Tu arrêtes quand tu veux, sans préavis ni frais. Un message suffit, et tu ne paies pas le mois suivant.</p>
+      </details>
+      <details>
+        <summary>À quoi sert exactement ce que je paie ?</summary>
+        <p>À 60 clips verticaux par mois, sous-titrés, avec un titre proposé pour chacun, livrés en lot. Pendant l’accès anticipé, je les prépare moi-même avec toi.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Informations légales">
+      <a href="/mentions-legales.html">Mentions légales</a>
+      <a href="/cgv.html">Conditions générales de vente</a>
+      <a href="/confidentialite.html">Politique de confidentialité</a>
+    </nav>
+    <p>AKN HOLDING SAS · SIRET 106 277 452 00012</p>
+    <p>7 bis rue du Rousselet, 44120 Vertou</p>
+    <p>© Clipperie</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <div class="btn">Ouverture très bientôt</div>
+</div>
+
+</body>
+</html>
